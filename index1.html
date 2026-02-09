@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        multiply every element in the array by 10
+    </p>
+    <p id="array">
+
+    </p>
+    <button onclick="multiply()">
+        multiple every element by 10
+    </button>
+    <p id="result">
+
+    </p>
+    <script>
+       var number=[23,12,2,45,125]
+       document.getElementById("array").innerHTML=number
+       function myfunction(num){
+        return num*10
+       }
+function multiply(){
+var newnumber= number.map(myfunction)
+  
+    document.getElementById("result").innerHTML=newnumber
+}
+
+
+    </script>
+</body>
+</html>
